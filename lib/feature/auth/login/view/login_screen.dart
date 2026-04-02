@@ -106,6 +106,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                   ],
                 ),
+
                 SizedBox(height: h * 0.02),
                 login.isLoading
                     ? CircularProgressIndicator()
