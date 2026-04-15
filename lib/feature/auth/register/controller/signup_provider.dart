@@ -1,8 +1,6 @@
 import 'dart:convert';
-
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
-
 import '../../../../core/constant/api_const.dart';
 import '../../../../screens/login_screen.dart';
 import '../../login/view/login_screen.dart';
@@ -10,14 +8,11 @@ import '../../login/view/login_screen.dart';
 class SignupProvider extends ChangeNotifier {
   bool isLoading = false;
   final url = Uri.parse(ApiConst.register);
-
   Future signup({
     required BuildContext context,
-    required String username,
-    required String email,
-    required String phone,
+    required String username, required String email, required String phone,
     required String password,
-}) async {
+  }) async {
       isLoading = true;
       notifyListeners();
     try {

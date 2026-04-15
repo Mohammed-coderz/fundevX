@@ -97,6 +97,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     Text("Remember me"),
                     Checkbox(
                       checkColor: Colors.white,
+
                       value: isChecked,
                       onChanged: (bool? value) {
                         setState(() {
