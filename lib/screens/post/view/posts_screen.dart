@@ -47,12 +47,18 @@ class _PostsScreenState extends State<PostsScreen> {
           : ListView.separated(
               itemBuilder: (context, index) {
                 final post = posts[index];
-                if(posts.isEmpty){
-                  return Center(child: Text("there is no data"),);
+                if (posts.isEmpty) {
+                  return Center(child: Text("there is no data"));
                 }
                 return ListTile(
-                  title: Text(post.title ?? "-",style: TextStyle(fontSize: 20,fontWeight: FontWeight.w700),),
-                  subtitle: Text(post.body ?? "-",style: TextStyle(fontSize: 15,fontWeight: FontWeight.w300),),
+                  title: Text(
+                    post.title ?? "-",
+                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700),
+                  ),
+                  subtitle: Text(
+                    post.body ?? "-",
+                    style: TextStyle(fontSize: 15, fontWeight: FontWeight.w300),
+                  ),
                 );
               },
               separatorBuilder: (context, index) {

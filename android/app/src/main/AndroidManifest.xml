@@ -6,6 +6,8 @@
         android:label="fundev_x"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+        <meta-data android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDBRJSBT47zpbhbIyacWTy3YdWWybQCYyU"/>
         <activity
             android:name=".MainActivity"
             android:exported="true"

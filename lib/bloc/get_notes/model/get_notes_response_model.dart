@@ -1,8 +1,9 @@
-import '../../shared/models/note_model.dart';
+
+import 'note_model.dart';
 
 class GetNotesResponseModel {
   final bool status;
-  final String message;
+  final String? message;
   final List<NoteModel> data;
 
   GetNotesResponseModel({
